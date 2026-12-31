@@ -1,0 +1,59 @@
+name: 北信科++
+title: 北信科 - 你的大学生活从这里开始
+headline: 北信科 - 你的大学生活从这里开始
+subtitle: '十年北信科新生指南 | 新生群管理团队倾情奉献'
+description: 新生们，这里有十余年新生管理团队倾情奉献新生指南，还有热心可爱的学长学姐为你解答，欢迎来到北京信息科技大学!
+icon: /assets/wiki/fresher/caiselogo.png
+cover: /assets/wiki/fresher/官网封面.jpg
+coverpage: true
+repo: 840119580/myblog-source
+background: https://gcore.jsdelivr.net/gh/cdn-x/placeholder@1.0.14/image/site-bg1@small.webp
+homepage: /index.html
+preview:
+  type: image
+  src: /assets/wiki/fresher/caiselogo.png
+  alt: 北信科++
+comment_title: '评论区积极交流，源码已公开，可自行fork更新 [GitHub](https://github.com/840119580/myblog-source) 。'
+tree:
+  我他妈来啦:
+    - /index.html
+    - wiki/fresher/我tm来啦-新生微信群友链/
+  重要文档☆:
+    - wiki/fresher/2025新生指南/
+    - wiki/fresher/2023各大竞赛指导手册/
+    - wiki/fresher/2023北信科社团介绍/
+  新生入学指南:
+    - wiki/fresher/新生入学指南-准备及领取的材料/
+    - wiki/fresher/新生入学指南-开学须知/
+    - wiki/fresher/新生入学指南-学校要求及专业设置/
+    - wiki/fresher/学校生活指南-考生问答/
+  学校生活指南:
+    - wiki/fresher/学校生活指南-学校设施/
+    - wiki/fresher/学校生活指南-图书馆介绍/
+    - wiki/fresher/学校生活指南-餐饮住宿作息/
+    - wiki/fresher/学校生活指南-各校区位置/
+  校内美食推荐:
+    - wiki/fresher/校内美食推荐-官方二食堂介绍/
+    - wiki/fresher/校内美食推荐-官方二食堂索引/
+    - 'wiki/fresher/校内美食推荐-小营学姐的美食推荐☆ by 赵宏蕾.html'
+    - wiki/fresher/校内美食推荐-新校区线上点餐系统/
+    - wiki/fresher/校内美食推荐-新校区校内店铺大全/
+  京外生源指南:
+    - wiki/fresher/京外生源指南-北京交通总览/
+    - wiki/fresher/京外生源指南-北京地铁介绍/
+    - wiki/fresher/京外生源指南-京外学生来校/
+  北京美食地图:
+    - wiki/fresher/京外生源指南-北京美食地图/
+  附录:
+    - wiki/fresher/附录一/
+    - wiki/fresher/附录二/
+    - wiki/fresher/附录三/
+    - wiki/fresher/附录四/
+    - wiki/fresher/附录五/
+    - wiki/fresher/附录六/
+    - wiki/fresher/附录七/
+    - wiki/fresher/附录八/
+    - wiki/fresher/附录九/
+  关于指南:
+    - wiki/fresher/更新日志/
+    - wiki/fresher/后续更新计划/
