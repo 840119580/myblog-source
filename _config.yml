@@ -10,22 +10,26 @@ subtitle:  欢迎来到北京信息科技大学 | 学弟学妹快快到碗里来
 description: ''
 keywords:
 author: 新生群管理团队
-language: -zh-CN
+language: zh-CN
 timezone: ''
 
 inject:
   head:
     - <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC&display=swap" rel="stylesheet">
+    - <style>.l_cover.wiki-hero .wiki-cover-background{filter:blur(40px);transform:scale(1.12)}</style>
+    - <style>.article-footer:not(:has(*)){display:none}</style>
+    - <style>.l_main nav.wiki,.l_left nav.wiki,.l_left .wiki-home-wrap{display:none}.md-text .tag-plugin.grid[style*="repeat(2, 1fr)"]{grid-template-columns:repeat(2,minmax(0,1fr))}@media(max-width:640px){.md-text .tag-plugin.grid[style*="repeat(2, 1fr)"]{grid-template-columns:minmax(0,1fr)}}</style>
+    - <script>if(location.pathname==='/wiki/'||location.pathname==='/wiki/index.html')location.replace('/');</script>
+    - <style>.tag-plugin.note[color^="#"]{border-width:2px}.tag-plugin.note[color="#196fa2"]{border-color:#196fa2}.tag-plugin.note[color="#1999a6"]{border-color:#1999a6}.tag-plugin.note[color="#2da47a"]{border-color:#2da47a}.tag-plugin.note[color="#2fa6c4"]{border-color:#2fa6c4}.tag-plugin.note[color="#6b4276"]{border-color:#6b4276}.tag-plugin.note[color="#9bc846"]{border-color:#9bc846}.tag-plugin.note[color="#af378b"]{border-color:#af378b}.tag-plugin.note[color="#c64c49"]{border-color:#c64c49}.tag-plugin.note[color="#d6a119"]{border-color:#d6a119}.tag-plugin.note[color="#d8b0ab"]{border-color:#d8b0ab}.tag-plugin.note[color="#e8d843"]{border-color:#e8d843}.tag-plugin.note[color="#f6cb93"]{border-color:#f6cb93}.tag-plugin.note[color="#FFEBF2"]{background:#FFEBF2;border:0}.tag-plugin.note[color="#FFF8E7"]{background:#FFF8E7;border:0}.md-text .tag-plugin.note[color="#FFF8E7"] .body{text-align:center;font-weight:700}.tag-plugin.note[color="#f4daf1"]{background:#f4daf1;border:0}.tag-plugin.note[color="#fceecf"]{background:#fceecf;border:0}.md-text .tag-plugin.note[color="red"] .body{text-align:center}</style>
+    - <style>.md-text table.form-table{display:table;width:100%;border-collapse:collapse;margin:1rem 0;font-size:.95rem}.md-text table.form-table td{border:1px solid var(--text-p2);padding:.5rem .45rem;text-align:center;white-space:normal;line-height:1.5;background:transparent}.md-text table.form-table td:first-child{white-space:nowrap}.md-text table.form-table td.left{text-align:left}.md-text table.form-table tr{border:0}.md-text table.form-table tr:hover{background:transparent}</style>
+    - <style>.md-text h3[id="一号线、八通线"]{color:#c64c49}.md-text h3[id="二号线"]{color:#196fa2}.md-text h3[id="四号线、大兴线"]{color:#1999a6}.md-text h3[id="五号线"]{color:#af378b}.md-text h3[id="六号线"]{color:#d6a119}.md-text h3[id="七号线"]{color:#f6cb93}.md-text h3[id="八号线"]{color:#2da47a}.md-text h3[id="九号线"]{color:#9bc846}.md-text h3[id="十号线"]{color:#2fa6c4}.md-text h3[id="十三号线"]{color:#e8d843}.md-text h3[id="十四号线"]{color:#d8b0ab}.md-text h3[id="十五号线"]{color:#6b4276}</style>
   script:
 
 # URL
 ## Set your site url here. For example, if you use GitHub Page, set url as 'https://username.github.io/project'
-url: https://www.xn--vuq01fsfz80dj9cl05amqh.tech/
+url: https://bistu.ikunx.site
 permalink: :year/:month/:day/:title/
 permalink_defaults:
-pretty_urls:
-  trailing_index: true # Set to false to remove trailing 'index.html' from permalinks
-  trailing_html: true # Set to false to remove trailing '.html' from permalinks
 
 # Directory
 source_dir: source
